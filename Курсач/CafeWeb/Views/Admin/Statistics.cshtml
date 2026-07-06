@@ -1,0 +1,62 @@
+﻿@{
+    ViewData["Title"] = "Статистика ресторана";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2>📊 Финансовая статистика</h2>
+    <a href="/Admin/Index" class="btn btn-outline-secondary">В хаб</a>
+</div>
+
+<div class="row mb-4">
+    <div class="col-md-6">
+        <div class="card shadow-sm border-0 bg-success text-white h-100">
+            <div class="card-body text-center d-flex flex-column justify-content-center py-4">
+                <h5 class="card-title text-uppercase mb-3">Общая выручка</h5>
+                <h1 class="display-4 fw-bold mb-0">@ViewBag.TotalRevenue.ToString("0.00") <span class="fs-4">руб.</span></h1>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card shadow-sm border-0 bg-primary text-white h-100">
+            <div class="card-body text-center d-flex flex-column justify-content-center py-4">
+                <h5 class="card-title text-uppercase mb-3">Успешных заказов</h5>
+                <h1 class="display-4 fw-bold mb-0">@ViewBag.TotalOrdersCount</h1>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card shadow-sm border-0 mb-4">
+    <div class="card-header bg-white py-3">
+        <h5 class="mb-0">🏆 Топ-5 популярных блюд</h5>
+    </div>
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0">
+                <thead class="table-light">
+                    <tr>
+                        <th class="ps-4">Название блюда</th>
+                        <th class="text-center">Продано порций</th>
+                        <th class="text-end pe-4">Принесено выручки</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (ViewBag.PopularItems != null)
+                    {
+                        foreach (var item in ViewBag.PopularItems)
+                        {
+                                    <tr>
+                                        <td class="ps-4 fw-bold">@item.Name</td>
+                                        <td class="text-center">
+                                            <span class="badge bg-secondary rounded-pill px-3 py-2">@item.QuantitySold шт.</span>
+                                        </td>
+                                        <td class="text-end pe-4 text-success fw-bold">@item.TotalEarned.ToString("0.00") руб.</td>
+                                    </tr>
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

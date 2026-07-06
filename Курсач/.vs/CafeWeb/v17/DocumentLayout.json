@@ -1,0 +1,619 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\admin\\tables.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\admin\\tables.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\booking\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\booking\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\admin\\createmenuitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\admin\\createmenuitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\menu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\menu\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\profile\\topupbalance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\profile\\topupbalance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\admin\\editmenuitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\admin\\editmenuitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\admin\\warehouse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\admin\\warehouse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\admin\\editwarehouse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\admin\\editwarehouse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\admin\\recipe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\admin\\recipe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\models\\restaurantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\models\\restaurantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\admin\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\admin\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\admin\\pendingusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\admin\\pendingusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|d:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\cafeweb\\cafeweb\\views\\admin\\statistics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{403A94A2-8815-48D7-83B5-E8B593F08D73}|CafeWeb\\CafeWeb.csproj|solutionrelative:cafeweb\\views\\admin\\statistics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 269,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBUAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T18:41:13.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Tables.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Tables.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Admin\\Tables.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Tables.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Admin\\Tables.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-02T18:25:04.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CafeWeb\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CafeWeb\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAwwHIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T13:10:16.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "CafeWeb\\Controllers\\BookingController.cs",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "CafeWeb\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAqwDIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T19:06:31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "CafeWeb\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Controllers\\CartController.cs",
+              "RelativeToolTip": "CafeWeb\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAAAKoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T07:28:28.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Controllers\\MenuController.cs",
+              "RelativeDocumentMoniker": "CafeWeb\\Controllers\\MenuController.cs",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Controllers\\MenuController.cs",
+              "RelativeToolTip": "CafeWeb\\Controllers\\MenuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:29:59.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "CafeWeb\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "CafeWeb\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAAJ4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:44:23.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "CafeWeb\\Controllers\\ProfileController.cs",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "CafeWeb\\Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T05:21:36.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwCIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T18:41:39.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Booking\\Index.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Booking\\Index.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Booking\\Index.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Booking\\Index.cshtml",
+              "ViewState": "AgIAALkAAAAAAAAAAADwv9UAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T19:07:27.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateMenuItem.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\CreateMenuItem.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Admin\\CreateMenuItem.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\CreateMenuItem.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Admin\\CreateMenuItem.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-01T05:35:16.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Create.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Admin\\Create.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Create.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Admin\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T13:16:54.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T12:41:59.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Menu\\Index.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Menu\\Index.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Menu\\Index.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Menu\\Index.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACQAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T12:32:10.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "CafeWeb\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "CafeWeb\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAHUBAAAAAAAAAAAuwH8BAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T13:15:20.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Menu.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Menu.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Admin\\Menu.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Menu.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Admin\\Menu.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwBwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-01T05:32:54.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Profile\\Index.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Profile\\Index.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Profile\\Index.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Profile\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-01T05:22:23.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TopUpBalance.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Profile\\TopUpBalance.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Profile\\TopUpBalance.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Profile\\TopUpBalance.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Profile\\TopUpBalance.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAACEAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-05T14:16:45.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EditMenuItem.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\EditMenuItem.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Admin\\EditMenuItem.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\EditMenuItem.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Admin\\EditMenuItem.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-01T05:35:41.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Users.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Admin\\Users.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Users.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Admin\\Users.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAUwEYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-01T05:42:11.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAUwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-02T07:29:23.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Table.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Models\\Table.cs",
+              "RelativeDocumentMoniker": "CafeWeb\\Models\\Table.cs",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Models\\Table.cs",
+              "RelativeToolTip": "CafeWeb\\Models\\Table.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T18:36:25.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Statistics.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Statistics.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Admin\\Statistics.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Statistics.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Admin\\Statistics.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAQwCsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-04T09:35:29.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EditWarehouse.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\EditWarehouse.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Admin\\EditWarehouse.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\EditWarehouse.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Admin\\EditWarehouse.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwBYAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-04T12:34:00.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Recipe.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Recipe.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Admin\\Recipe.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Recipe.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Admin\\Recipe.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-01T15:43:15.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAUwDQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T19:00:18.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PendingUsers.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\PendingUsers.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Admin\\PendingUsers.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\PendingUsers.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Admin\\PendingUsers.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T18:54:05.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Admin\\Edit.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Edit.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Admin\\Edit.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAB8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T13:17:22.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Warehouse.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Warehouse.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Admin\\Warehouse.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Admin\\Warehouse.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Admin\\Warehouse.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwBkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T13:16:29.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Order\\Index.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAUwD0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T12:54:12.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Order\\Create.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\Order\\Create.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\Order\\Create.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\Order\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T12:45:00.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T12:40:43.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RestaurantDbContext.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Models\\RestaurantDbContext.cs",
+              "RelativeDocumentMoniker": "CafeWeb\\Models\\RestaurantDbContext.cs",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Models\\RestaurantDbContext.cs",
+              "RelativeToolTip": "CafeWeb\\Models\\RestaurantDbContext.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAUwH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:25:55.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Program.cs",
+              "RelativeDocumentMoniker": "CafeWeb\\Program.cs",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Program.cs",
+              "RelativeToolTip": "CafeWeb\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T12:27:21.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "CafeWeb\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "CafeWeb\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-30T12:39:35.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "CafeWeb\\appsettings.json",
+              "ToolTip": "D:\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430 3 \u043A\u0443\u0440\u0441\\CafeWeb\\CafeWeb\\appsettings.json",
+              "RelativeToolTip": "CafeWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-30T12:26:42.88Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

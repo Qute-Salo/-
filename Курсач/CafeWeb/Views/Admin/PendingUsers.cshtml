@@ -1,0 +1,48 @@
+﻿@model IEnumerable<CafeWeb.Models.User>
+
+@{
+    ViewData["Title"] = "Заявки сотрудников";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2>Ожидают подтверждения</h2>
+    <a href="/Admin/Index" class="btn btn-outline-secondary">Назад</a>
+</div>
+
+<div class="table-responsive bg-white shadow-sm rounded p-3">
+    @if (!Model.Any())
+    {
+            <div class="alert alert-success m-0">Нет новых заявок от сотрудников.</div>
+    }
+    else
+    {
+            <table class="table table-hover align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th>ID</th>
+                        <th>ФИО</th>
+                        <th>Телефон / Контакты</th>
+                        <th>Запрашиваемая Роль</th>
+                        <th class="text-end">Действия</th>
+                    </tr>
+                </thead>
+                <tbody>
+                @foreach (var user in Model)
+                {
+                            <tr>
+                                <td>@user.Id</td>
+                                <td><strong>@user.FullName</strong></td>
+                                <td>@user.ContactInfo</td>
+                                <td><span class="badge bg-warning text-dark fs-6">@user.Role</span></td>
+                                <td class="text-end">
+                                    <form method="post" action="/Admin/ApproveUser" class="d-inline">
+                                        <input type="hidden" name="id" value="@user.Id" />
+                                        <button type="submit" class="btn btn-sm btn-success">✅ Одобрить</button>
+                                    </form>
+                                </td>
+                            </tr>
+                }
+                </tbody>
+            </table>
+    }
+</div>

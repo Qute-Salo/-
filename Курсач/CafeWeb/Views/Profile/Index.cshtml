@@ -1,0 +1,107 @@
+﻿@model CafeWeb.Models.User
+@{
+    ViewData["Title"] = "Личный кабинет";
+}
+
+<div class="container my-4">
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm border-0">
+                <div class="card-body text-center">
+                    <div class="fs-1 mb-2">👤</div>
+                    <h4 class="card-title fw-bold">@Model.FullName</h4>
+                    <p class="text-muted mb-3">@Model.Role</p>
+
+                    <div class="p-3 bg-light rounded mb-3">
+                        <span class="text-muted d-block small">Контактные данные:</span>
+                        <strong class="fs-6">@Model.ContactInfo</strong>
+                    </div>
+
+                    <div class="p-3 bg-success bg-opacity-10 text-success rounded mb-4">
+                        <span class="d-block small text-uppercase fw-bold">Баланс счета:</span>
+                        <strong class="fs-3">@(Model.Balance?.ToString("0.00") ?? "0.00") руб.</strong>
+                    </div>
+
+                    <form method="post" action="/Profile/TopUpBalance" class="mt-3">
+              
+                       
+                    
+                            @if (TempData["SuccessMessage"] != null)
+                            {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+                                    @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+                            }
+
+<div class="d-flex justify-content-center mt-3">
+    <a asp-controller="Profile" asp-action="TopUpBalance" class="btn btn-primary btn-lg px-4 shadow-sm">
+        💳 Пополнить баланс
+    </a>
+
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-8">
+            <h3 class="mb-4">📜 Ваши заказы</h3>
+
+            @if (!Model.Orders.Any(o => o.Status != "Корзина"))
+            {
+                    <div class="alert alert-info shadow-sm">Вы еще не оформляли заказы. Самое время заглянуть в <a href="/Menu/Index">меню</a>!</div>
+            }
+            else
+            {
+                    <div class="d-flex flex-column gap-3">
+                    @foreach (var order in Model.Orders.Where(o => o.Status != "Корзина").OrderByDescending(o => o.Id))
+                    {
+                                <div class="card shadow-sm border-0">
+                                    <div class="card-header bg-white d-flex justify-content-between align-items-center py-3 border-bottom-0">
+                                        <div>
+                                            <span class="fw-bold fs-5">Заказ #@order.Id</span>
+                                            <span class="text-muted ms-2">(Стол №@order.TableNumber)</span>
+                                        </div>
+                                        <div class="d-flex gap-2">
+                                            <span class="badge @(order.Status == "Ожидает" ? "bg-secondary" : order.Status == "Готовится" ? "bg-warning text-dark" : order.Status == "Готово" ? "bg-info" : "bg-success") px-3 py-2">
+                                                🫕 @order.Status
+                                            </span>
+                                            <span class="badge @(order.PaymentStatus == "Оплачен" ? "bg-success" : "bg-danger") px-3 py-2">
+                                                🪙 @order.PaymentStatus
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="card-body bg-light mx-3 mb-3 rounded">
+                                        <h6 class="text-muted mb-2 small text-uppercase">Состав заказа:</h6>
+                                        <ul class="list-unstyled mb-0">
+                                    @foreach (var item in order.OrderItems)
+                                    {
+                                                    <li class="d-flex justify-content-between border-bottom border-2 border-white py-1">
+                                                                   <span>✔️ @item.MenuItem.Name <strong class="text-muted">x@(item.Quantity)</strong></span>
+                                                        <span class="fw-bold">@((item.Price * item.Quantity).ToString("0.00")) руб.</span>
+                                                    </li>
+                                    }
+                                        </ul>
+                                              <div class="d-flex justify-content-end align-items-center mt-3 border-top pt-3">
+            <div class="me-4 text-end">
+                <span class="text-muted d-block small">Общая стоимость:</span>
+                <strong class="fs-5 text-success">@order.TotalCost.ToString("0.00") руб.</strong>
+            </div>
+
+                                    @if (order.PaymentStatus != "Оплачен")
+                                    {
+                    <form method="post" action="/Profile/PayOrder" class="m-0">
+                        <input type="hidden" name="orderId" value="@order.Id" />
+                        <button type="submit" class="btn btn-outline-success">💳 Оплатить с баланса</button>
+                    </form>
+                                    }
+        </div>
+                                    </div>
+                                </div>
+                    }
+                    </div>
+            }
+        </div>
+    </div>
+</div>

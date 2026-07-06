@@ -1,0 +1,71 @@
+﻿@model IEnumerable<CafeWeb.Models.User>
+
+@{
+    ViewData["Title"] = "Пользователи";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2>Управление пользователями</h2>
+    <a href="/Admin/Index" class="btn btn-outline-secondary">В хаб</a>
+</div>
+
+<div class="table-responsive bg-white shadow-sm rounded p-3">
+    <table class="table table-hover align-middle">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>ФИО</th>
+                <th>Роль</th>
+                <th>Контакты</th>
+                <th>Статус</th>
+                <th class="text-end">Управление</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var user in Model)
+            {
+                    <tr>
+                        <td>@user.Id</td>
+                        <td><strong>@user.FullName</strong></td>
+                        <td>@user.Role</td>
+                        <td>@user.ContactInfo</td>
+                        <td>
+                        @if (user.IsBlocked)
+                        {
+                                    <span class="badge bg-danger">Заблокирован</span>
+                        }
+                        else
+                        {
+                                    <span class="badge bg-success">Активен</span>
+                        }
+                        </td>
+                        <td class="text-end">
+                        @if (user.Role != "Администратор")
+                        {
+                                    <form method="post" action="/Admin/ToggleBlock" class="d-inline me-1">
+                                        <input type="hidden" name="id" value="@user.Id" />
+                                @if (user.IsBlocked)
+                                {
+                                                <button type="submit" class="btn btn-sm btn-outline-success">Разблокировать</button>
+                                }
+                                else
+                                {
+                                                <button type="submit" class="btn btn-sm btn-warning" onclick="return confirm('Отправить пользователя в черный список?');">В ЧС</button>
+                                }
+                                    </form>
+
+                                    <form method="post" action="/Admin/DeleteUser" class="d-inline">
+                                        <input type="hidden" name="id" value="@user.Id" />
+                                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Навсегда удалить этого пользователя из базы SQL Server?');">Удалить</button>
+                                    </form>
+                        }
+                        else
+                        {
+                                    <span class="text-muted small">Недоступно</span>
+                        }
+                        </td>
+                    </tr>
+            }
+        </tbody>
+    </table>
+</div>

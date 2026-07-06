@@ -1,0 +1,58 @@
+﻿@model CafeWeb.Models.MenuItem
+
+@{
+    ViewData["Title"] = "Редактировать блюдо";
+}
+
+<div class="row justify-content-center mt-4">
+    <div class="col-md-6">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h3 class="card-title text-center mb-4">Редактирование блюда</h3>
+
+                <form method="post" action="/Admin/EditMenuItem">
+                    <input type="hidden" name="Id" value="@Model.Id" />
+
+                    <div class="mb-3">
+                        <label class="form-label">Название блюда</label>
+                        <input type="text" name="Name" value="@Model.Name" class="form-control" required />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Описание / Ингредиенты</label>
+                        <textarea name="Recipe" class="form-control" rows="3" required>@Model.Recipe</textarea>
+                    </div>
+
+                    <div class="mb-4">
+                       <label asp-for="Price" class="form-label">Цена</label>
+    <input type="number" 
+           id="Price" 
+           name="Price" 
+           class="form-control" 
+           step="any" 
+           value="@Model.Price.ToString(System.Globalization.CultureInfo.InvariantCulture)" />
+    <span asp-validation-for="Price" class="text-danger"></span>
+                    </div>
+                    <div class="form-group mb-3">
+    <label asp-for="ImageUrl" class="form-label">Ссылка на картинку блюда</label>
+    <input asp-for="ImageUrl" class="form-control" placeholder="https://example.com/image.jpg" />
+    <span asp-validation-for="ImageUrl" class="text-danger"></span>
+</div>
+
+                    @if (!string.IsNullOrEmpty(Model.ImageUrl))
+                    {
+        <div class="mb-3">
+            <label class="form-label d-block">Текущее изображение:</label>
+            <img src="@Model.ImageUrl" alt="@Model.Name" style="max-height: 120px; border-radius: 6px; border: 1px solid #ddd;" />
+        </div>
+                    }
+                    <div class="d-flex justify-content-between">
+                        <a href="/Admin/Menu" class="btn btn-outline-secondary">Назад</a>
+                        <button type="submit" class="btn btn-primary">Сохранить изменения</button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

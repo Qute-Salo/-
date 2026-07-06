@@ -1,0 +1,93 @@
+﻿@model CafeWeb.Models.MenuItem
+
+@{
+    ViewData["Title"] = "Состав блюда";
+    var warehouseItems = ViewBag.WarehouseItems as IEnumerable<CafeWeb.Models.Warehouse>;
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2>Состав блюда: <span class="text-primary">@Model.Name</span></h2>
+    <a href="/Admin/Menu" class="btn btn-outline-secondary">Назад к меню</a>
+</div>
+
+<div class="row">
+    <div class="col-md-8 mb-4">
+        <div class="card shadow-sm">
+            <div class="card-header bg-white">
+                <h5 class="mb-0">Ингредиенты для 1 порции</h5>
+            </div>
+            <div class="card-body p-0">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th class="ps-3">Продукт</th>
+                            <th>Количество</th>
+                            <th>Ед. изм.</th>
+                            <th class="text-end pe-3">Действие</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (!Model.RecipeIngredients.Any())
+                        {
+                                <tr>
+                                    <td colspan="4" class="text-center text-muted py-3">Ингредиенты пока не добавлены. Заказ этого блюда ничего не спишет со склада.</td>
+                                </tr>
+                        }
+                        else
+                        {
+                            foreach (var item in Model.RecipeIngredients)
+                            {
+                                        <tr>
+                                            <td class="ps-3"><strong>@item.Warehouse.ProductName</strong></td>
+                                            <td>@item.RequiredQuantity.ToString("0.00")</td>
+                                            <td>@item.Warehouse.Unit</td>
+                                            <td class="text-end pe-3">
+                                                <form method="post" action="/Admin/RemoveIngredient" class="m-0">
+                                                    <input type="hidden" name="id" value="@item.Id" />
+                                                    <input type="hidden" name="menuItemId" value="@Model.Id" />
+                                                    <button type="submit" class="btn btn-sm btn-outline-danger">Удалить</button>
+                                                </form>
+                                            </td>
+                                        </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow-sm">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0">Добавить продукт</h5>
+            </div>
+            <div class="card-body">
+                <form method="post" action="/Admin/AddIngredient">
+                    <input type="hidden" name="MenuItemId" value="@Model.Id" />
+
+                    <div class="mb-3">
+                        <label class="form-label">Продукт со склада</label>
+                        <select name="WarehouseId" class="form-select" required>
+                            <option value="">-- Выберите продукт --</option>
+                            @if (warehouseItems != null)
+                            {
+                                foreach (var whItem in warehouseItems)
+                                {
+                                            <option value="@whItem.Id">@whItem.ProductName (@whItem.Unit)</option>
+                                }
+                            }
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Количество на 1 порцию</label>
+                        <input type="number" name="RequiredQuantity" step="0.01" class="form-control" required />
+                    </div>
+
+                    <button type="submit" class="btn btn-success w-100">Добавить</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

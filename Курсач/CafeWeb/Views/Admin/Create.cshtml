@@ -1,0 +1,37 @@
+﻿@model CafeWeb.Models.Warehouse
+
+@{
+    ViewData["Title"] = "Добавить продукт";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-sm">
+            <div class="card-header bg-success text-white">
+                <h4 class="mb-0">Добавление на склад</h4>
+            </div>
+            <div class="card-body">
+                <form method="post" action="/Admin/Create">
+
+                    <div class="mb-3">
+                        <label class="form-label">Название продукта</label>
+                        <input type="text" name="ProductName" class="form-control" required />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Количество</label>
+                        <input type="number" step="0.01" name="Quantity" class="form-control" required />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Единицы измерения (кг, л, шт)</label>
+                        <input type="text" name="Unit" class="form-control" required />
+                    </div>
+
+                    <button type="submit" class="btn btn-success w-100">Сохранить продукт</button>
+                    <a href="/Admin/Index" class="btn btn-outline-secondary w-100 mt-2">Отмена</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

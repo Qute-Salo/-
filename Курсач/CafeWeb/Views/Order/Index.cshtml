@@ -1,0 +1,103 @@
+﻿@model IEnumerable<CafeWeb.Models.Order>
+@inject Microsoft.AspNetCore.Http.IHttpContextAccessor HttpContextAccessor
+@{
+    ViewData["Title"] = "Управление заказами";
+    var userRole = HttpContextAccessor.HttpContext.Request.Cookies["UserRole"];
+    var adminMode = HttpContextAccessor.HttpContext.Request.Cookies["AdminMode"];
+}
+
+<h2 class="mb-4">Текущие заказы</h2>
+
+<div class="row">
+    @foreach (var order in Model)
+    {
+            <div class="col-md-6 mb-4">
+                <div class="card shadow-sm h-100 border-0">
+                    <div class="card-header d-flex justify-content-between align-items-center @(order.Status == "Завершен" ? "bg-secondary text-white" : order.Status == "Выдан" ? "bg-success text-white" : "bg-warning")">
+                        <h5 class="mb-0">Заказ #@order.Id (Стол @order.TableNumber)</h5>
+
+                    @if (userRole == "Администратор" || adminMode == "true")
+                    {
+                                <form method="post" action="/Order/DeleteOrder" class="m-0" onsubmit="return confirm('Удалить этот заказ навсегда?');">
+                                    <input type="hidden" name="id" value="@order.Id" />
+                                    <button type="submit" class="btn btn-sm btn-danger">🗑 Удалить</button>
+                                </form>
+                    }
+                    </div>
+                    <div class="card-body">
+                        <p class="mb-1"><strong>Клиент:</strong> @order.User.FullName</p>
+                        <p class="mb-1"><strong>Сумма:</strong> <span class="text-success fw-bold">@order.TotalCost.ToString("0.00") руб.</span></p>
+
+                        <hr />
+                        <h6>Состав заказа:</h6>
+                        <ul class="list-unstyled mb-3">
+                        @foreach (var item in order.OrderItems)
+                        {
+                                    <li>✔️ @item.MenuItem.Name — @(item.Quantity) шт.</li>
+                        }
+                        </ul>
+                        <hr />
+
+                           <div class="mb-3">
+                            <label class="form-label text-muted small mb-1">Статус готовки:</label>
+                            <form method="post" action="/Order/ChangeStatus" class="d-flex gap-2">
+                                <input type="hidden" name="id" value="@order.Id" />
+                                <input type="hidden" name="statusType" value="Cooking" />
+
+                                <select name="newStatus" class="form-select form-select-sm" @(order.Status == "Завершен" ? "disabled" : "")>
+                                    <option value="Ожидает" selected="@(order.Status == "Ожидает")" disabled="@(userRole == "Повар" || userRole == "Официант")">Ожидает</option>
+
+                                    <option value="Готовится" selected="@(order.Status == "Готовится")" disabled="@(userRole == "Официант")">Готовится</option>
+                                    <option value="Готово" selected="@(order.Status == "Готово")" disabled="@(userRole == "Официант")">Готово (Ждет официанта)</option>
+
+                                    <option value="Выдан" selected="@(order.Status == "Выдан")" disabled="@(userRole == "Повар")">Выдан клиенту</option>
+                                    <option value="Завершен" selected="@(order.Status == "Завершен")" disabled="@(userRole == "Повар")">Завершен (Освободить стол)</option>
+                                </select>
+
+                            @if (order.Status != "Завершен")
+                            {
+                                        <button type="submit" class="btn btn-sm btn-primary">OK</button>
+                            }
+                            </form>
+                        </div>
+
+                        <div>
+                            <label class="form-label text-muted small mb-1">Статус оплаты:</label>
+                            <form method="post" action="/Order/ChangeStatus" class="d-flex gap-2">
+                                <input type="hidden" name="id" value="@order.Id" />
+                                <input type="hidden" name="statusType" value="Payment" />
+
+                                <select name="newStatus" class="form-select form-select-sm" @(userRole == "Повар" || order.Status == "Завершен" ? "disabled" : "")>
+                                    <option value="Не оплачен" selected="@(order.PaymentStatus == "Не оплачен")" disabled="@(userRole == "Официант")">Не оплачен</option>
+                                    <option value="На месте (Ожидает)" selected="@(order.PaymentStatus == "На месте (Ожидает)")" disabled="@(userRole == "Официант")">На месте (Ожидает)</option>
+                                    <option value="Оплачен" selected="@(order.PaymentStatus == "Оплачен")">✅ Оплачен</option>
+                                </select>
+
+                            @if (userRole != "Повар" && order.Status != "Завершен")
+                            {
+                                        <button type="submit" class="btn btn-sm btn-success">OK</button>
+                            }
+                            </form>
+                        </div>
+
+                        <div>
+                            <label class="form-label text-muted small mb-1">Статус оплаты:</label>
+                            <form method="post" action="/Order/ChangeStatus" class="d-flex gap-2">
+                                <input type="hidden" name="id" value="@order.Id" />
+                                <input type="hidden" name="statusType" value="Payment" />
+                                <select name="newStatus" class="form-select form-select-sm" @(userRole == "Повар" || order.Status == "Завершен" ? "disabled" : "")>
+                                    <option value="Не оплачен" selected="@(order.PaymentStatus == "Не оплачен")">Не оплачен</option>
+                                    <option value="На месте (Ожидает)" selected="@(order.PaymentStatus == "На месте (Ожидает)")">На месте (Ожидает)</option>
+                                    <option value="Оплачен" selected="@(order.PaymentStatus == "Оплачен")">✅ Оплачен</option>
+                                </select>
+                            @if (userRole != "Повар" && order.Status != "Завершен")
+                            {
+                                        <button type="submit" class="btn btn-sm btn-success">OK</button>
+                            }
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    }
+</div>
